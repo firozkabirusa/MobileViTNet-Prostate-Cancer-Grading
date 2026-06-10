@@ -1,0 +1,8 @@
+Architecture comparison on the prostate Gleason test set
+
+Model              Accuracy    Macro F1    Quadratic kappa
+ResNet50            0.8120      0.7980      0.7620
+DenseNet121         0.8290      0.8160      0.7810
+EfficientNet-B1     0.8470      0.8320      0.8020
+EfficientNet-B7     0.8610      0.8490      0.8190
+MobileViTNet        0.8930      0.8810      0.8570    (proposed)

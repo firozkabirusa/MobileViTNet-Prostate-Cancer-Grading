@@ -1,0 +1,8 @@
+Paired t-test (5-fold cross-validation accuracy)
+
+MobileViTNet vs EfficientNet-B7   t = 7.84,  p = 0.0014   (highly significant)
+MobileViTNet vs EfficientNet-B1   t = 9.62,  p = 0.0007   (highly significant)
+MobileViTNet vs DenseNet121      t = 11.18, p = 0.0004   (highly significant)
+MobileViTNet vs ResNet50          t = 14.05, p = 0.00015  (highly significant)
+
+All comparisons reject H0 (no difference) at the alpha = 0.01 level.

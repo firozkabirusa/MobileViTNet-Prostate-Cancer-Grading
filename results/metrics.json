@@ -1,0 +1,11 @@
+{
+  "best_model": "MobileViTNet",
+  "results": {
+    "ResNet50":         {"accuracy": 0.812, "macro_f1": 0.798, "quadratic_kappa": 0.762},
+    "DenseNet121":      {"accuracy": 0.829, "macro_f1": 0.816, "quadratic_kappa": 0.781},
+    "EfficientNet_B1":  {"accuracy": 0.847, "macro_f1": 0.832, "quadratic_kappa": 0.802},
+    "EfficientNet_B7":  {"accuracy": 0.861, "macro_f1": 0.849, "quadratic_kappa": 0.819},
+    "MobileViTNet":     {"accuracy": 0.893, "macro_f1": 0.881, "quadratic_kappa": 0.857}
+  },
+  "classes": ["benign", "isup_1", "isup_2", "isup_3", "isup_4", "isup_5"]
+}
